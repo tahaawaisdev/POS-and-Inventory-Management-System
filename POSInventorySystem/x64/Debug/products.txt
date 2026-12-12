@@ -1,0 +1,5 @@
+1|Rice 1kg|320.00|40
+2|Cooking Oil 1L|540.00|24
+3|Sugar 1kg|150.00|0
+4|Milk Pack 1L|280.00|0
+5|Tea 190g|290.00|12
