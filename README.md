@@ -1,4 +1,3 @@
-# POS-and-Inventory-Management-System
 # POS and Inventory Management System
 
 A Windows desktop application written in **C++** for a small grocery or convenience shop. It combines **billing (Point of Sale)** and **stock keeping (Inventory Management)** in one program: the same product record gives the price for the bill and loses the quantity after the sale.
